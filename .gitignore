@@ -1,0 +1,11 @@
+node_modules/
+.next/
+venv/
+.venv/
+__pycache__/
+.env
+.env.local
+chroma_db/
+uploads/
+sessions.json
+index_meta.json
